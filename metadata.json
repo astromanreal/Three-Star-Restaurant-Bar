@@ -1,0 +1,6 @@
+{
+  "name": "Three Star Restaurant and Bar",
+  "description": "Coastal Goan dining and lounge bar at Verna Pirni, Nagve, Goa 403722. Open daily 11:30 AM to 11:00 PM with Goan seafood, tandoor, biryanis, cocktails, and reservations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
